@@ -13,5 +13,9 @@ document.getElementById("multi-selection-value").addEventListener("mousedown", (
 
 // Get multiple values
 function getValues() {
-  
+  const selected = [];
+  document.querySelectorAll("#multi-selection-value option:checked")
+  .forEach(item => selected.push(item.value));
+
+  alert(`Selected values: ${selected.join(", ")}`);
 }
