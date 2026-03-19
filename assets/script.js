@@ -10,3 +10,8 @@ document.getElementById("multi-selection-value").addEventListener("mousedown", (
     e.target.selected = !e.target.selected;
   }
 });
+
+// Get multiple values
+function getValues() {
+  
+}
